@@ -1,1 +1,1 @@
-Welcome to the fabnet.io wiki!
+Firmware Architecture
